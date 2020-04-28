@@ -1,1 +1,1 @@
-Thanks for viewing the wiki
+# Thanks for viewing the wiki
